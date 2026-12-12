@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+  
+<meta name="theme-color" content="#09090b">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080A12">
+<title>E.L.IO. – Intelligence Ecosystem</title>
+
+<link rel="stylesheet" href="/elio-preview/css/staging.css?v=1">
+<style>#staging-banner{position:fixed;bottom:0;left:0;z-index:9999;background:#12344b;color:#fff;padding:3px 8px;font-size:10px;pointer-events:none}</style></head>
+
+<body><div id="staging-banner">E.L.IO. STAGING · TEST ONLY</div>
+
+<!-- LOGIN -->
+
+
+<section id="login" class="hidden">
+<header><strong>E.L.IO.</strong><span>Intelligence Ecosystem</span>
+<label><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12H22M12 2Q3 12 12 22Q21 12 12 2M4 7H20M4 17H20"/></svg><select id="authLang" aria-label="Jazyk / Language"><option value="cs">CZ</option><option value="en">EN</option></select></label></header>
+<h1 aria-label="E.L.IO."><svg viewBox="0 0 266 66" aria-hidden="true"><path stroke="white" fill="none" stroke-width="6" d="M53 6H14Q6 6 6 14V52Q6 60 14 60H53M6 33H49M69 56V63M87 3V52Q87 60 95 60H130M143 56V63M164 3V63M213 6C174 6 174 60 213 60H219C258 60 258 6 219 6ZM260 56V63"/></svg></h1>
+<div class="motto">EVOLVING INTELLIGENCE ECOSYSTEM</div>
+<div class="glass">
+<div id="login-form">
+<div class="entry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 21a9 7 0 0 1 18 0Z"/></svg><input id="email" type="email" autocomplete="email" placeholder="E-mailová adresa" aria-label="E-mailová adresa" data-en="Email address"></div>
+<div class="entry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v12H4ZM7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg><input id="password" type="password" autocomplete="current-password" placeholder="Heslo" aria-label="Heslo" data-en="Password"><button type="button" aria-label="Zobrazit heslo" aria-pressed="false" aria-controls="password"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg></button></div>
+
+<button id="loginBtn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12H21M13 4L21 12L13 20"/></svg><span data-en="Sign in">Přihlásit se</span></button>
+<div class="or"><span data-en="or">nebo</span></div>
+<div class="choices"><button id="showRegisterBtn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 21a9 7 0 0 1 18 0ZM20 6V12M17 9H23"/></svg><span data-en="Sign up">Registrovat se</span></button>
+<button id="forgotPasswordBtn" disabled title="Obnova hesla zatím není dostupná"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12A10 10 0 1 1 5 19M2 6V12H8"/></svg><span data-en="Forgot password">Zapomenuté heslo</span></button></div>
+</div>
+<div id="register-form" class="hidden">
+<div class="entry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 21a9 7 0 0 1 18 0Z"/></svg><input id="registerEmail" type="email" autocomplete="email" placeholder="E-mailová adresa" aria-label="E-mailová adresa" data-en="Email address"></div>
+<div class="entry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v12H4ZM7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg><input id="registerPassword" type="password" autocomplete="new-password" placeholder="Heslo" aria-label="Heslo" data-en="Password"><button type="button" aria-label="Zobrazit heslo" aria-pressed="false" aria-controls="registerPassword"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg></button></div>
+<div class="entry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v12H4ZM7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg><input id="registerPasswordConfirm" type="password" autocomplete="new-password" placeholder="Potvrzení hesla" aria-label="Potvrzení hesla" data-en="Confirm password"><button type="button" aria-label="Zobrazit heslo" aria-pressed="false" aria-controls="registerPasswordConfirm"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg></button></div>
+
+<button id="registerBtn"><span data-en="Create account">Vytvořit účet</span></button>
+</div>
+<button id="showLoginBtn" class="hidden"><span data-en="Back to sign in">Zpět na přihlášení</span></button>
+<div id="status" role="status"></div>
+</div>
+<footer><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4C10 0 5 2 5 6Q1 7 3 12Q0 16 6 18Q6 24 12 21Q18 24 18 18Q24 16 21 12Q23 7 19 6C19 2 14 0 12 4V21M6 9Q9 9 9 13M18 9Q15 9 15 13M6 18L8 16M18 18L16 16"/></svg><span data-en="Memory and knowledge">Paměť a znalosti</span></div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M14 1L4 14H11L9 23L20 9H13Z"/></svg><span data-en="Smart answers">Chytré odpovědi</span></div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12C-2 -8 -2 32 12 12S26 32 12 12"/></svg><span data-en="Continuous learning">Neustálé učení</span></div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1L22 5Q22 18 12 23Q2 18 2 5ZM9 11H15V16H9ZM10 11V9a2 2 0 0 1 4 0v2"/></svg><span data-en="Your privacy comes first">Vaše soukromí na prvním místě</span></div></footer>
+</section>
+<!-- APLIKACE -->
+
+<section id="app" class="hidden">
+
+  <aside class="sidebar">
+
+    <div class="side-logo">E.L.IO.</div>
+
+    <div class="side-label">HLAVNÍ PROSTŘEDÍ</div>
+
+    <button class="nav-button active" data-view="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z"/></svg><span>Konverzace</span>
+    </button>
+
+    <button class="nav-button" data-view="archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/></svg><span>Archiv</span>
+    </button>
+
+    <div class="side-label">OSOBNÍ PROSTOR</div>
+
+    <button class="nav-button" data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg><span>Poznámky</span>
+    </button>
+
+    <button class="nav-button" data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg><span>Dlouhodobá paměť</span>
+    </button>
+
+    <div class="side-label">ROZHRANÍ</div>
+
+    <button class="nav-button" data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg><span>Hlasový režim</span>
+    </button>
+
+    <button class="nav-button" data-view="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m12 2 2 3 4-1 1 4 3 2-2 4 1 4-4 1-3 3-3-3-4 1-1-4-3-2 2-4-1-4 4-1z"/></svg><span>Nastavení</span>
+    </button>
+
+    <div class="sidebar-bottom">
+      <button class="nav-button" id="logoutBtn">
+        ↪ &nbsp; Odhlásit se
+      </button>
+    </div>
+
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <h1 id="page-title">Konverzace</h1>
+
+      <div class="topbar-right"><select id="elio-lang" aria-label="Language" style="width:auto;min-width:65px;margin:0;padding:6px 9px"><option value="cs">CZ</option><option value="en">EN</option></select>
+        <span><span class="status-dot"></span>E.L.IO. online</span>
+      </div>
+    </header>
+
+    <div id="app-status"></div>
+
+    <!-- CHAT -->
+
+    <section class="view active" id="view-chat">
+
+      <div class="panel chat-panel command-home">
+
+        <div class="chat-header">
+          <div>
+            <h2>Osobní inteligence</h2>
+            <div id="conversation-title">Nový rozhovor</div>
+          </div>
+
+          <button class="secondary" id="new-chat">
+            ＋ Nový rozhovor
+          </button>
+        </div>
+
+        <div class="command-welcome"><div class="core-stage"><div class="core-ring ring-a"></div><div class="core-ring ring-b"></div><div class="core-ring ring-c"></div><div class="command-core"><span>E.L.IO.</span></div></div><div class="core-caption">PERSONAL INTELLIGENCE ECOSYSTEM</div><h2>Jak ti dnes mohu pomoci?</h2><p>Tvůj prostor pro myšlenky, práci a objevování.</p><div class="quick-actions"><button data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg><strong>Hlasový režim</strong><small>Začni rozhovor</small></button><button data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg><strong>Moje paměť</strong><small>Osobní kontext</small></button><button data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Poznámky</strong><small>Zachyť myšlenku</small></button></div></div><div id="chat-messages">
+          <p class="chat-message chat-assistant">
+            Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?
+          </p>
+        </div>
+
+        <div class="chat-input-area">
+
+          <textarea id="chat-input"
+            placeholder="Napiš zprávu..."
+            maxlength="8000"></textarea>
+
+          <div class="controls">
+            <button class="primary" id="chat-send">
+              Odeslat
+            </button>
+
+            <button class="secondary" id="chat-mic">
+              🎙 Mikrofon
+            </button>
+
+            <button class="secondary" id="voice-toggle">
+              🔊 Hlas zapnutý
+            </button>
+          </div>
+
+          <div id="chat-status"></div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ARCHIV -->
+
+    <section class="view" id="view-archive"><div class="section-hero"><div><div class="section-kicker">01 / HISTORY</div><h2>Archiv konverzací</h2><p>Všechny rozhovory na jednom místě.</p></div><div class="section-art"><svg viewBox="0 0 180 130" fill="none" stroke="#62dfff" stroke-width="1.5" aria-hidden="true"><rect x="38" y="24" width="104" height="22" rx="5"/><path d="M44 46v60h92V46M72 62h36M60 81h60M60 91h45"/><path opacity=".4" d="M22 15h136v100H22z"/></svg></div></div>
+
+      <div class="panel">
+        <h2>Archiv konverzací</h2>
+        <p class="muted">
+          Tvoje předchozí rozhovory na jednom místě.
+        </p>
+
+        <input id="archive-search"
+          placeholder="Hledat v názvech rozhovorů...">
+
+        <div id="archive-list">Ukázkový archiv</div>
+      </div>
+
+    </section>
+
+    <!-- POZNÁMKY -->
+
+    <section class="view" id="view-notes"><div class="section-hero"><div><div class="section-kicker">02 / WORKSPACE</div><h2>Osobní pracovní prostor</h2><p>Nápady, úkoly a myšlenky.</p></div><div class="section-art"><svg viewBox="0 0 180 130" fill="none" stroke="#62dfff" stroke-width="1.5" aria-hidden="true"><path d="M48 12h58l25 25v79H48zM106 12v25h25M64 54h50M64 68h50M64 82h35M64 96h25"/><path d="m120 92 32-32 8 8-32 32-12 4z"/></svg></div></div>
+
+      <div class="panel">
+        <h2>Moje poznámky</h2>
+        <p class="muted">
+          Samostatný prostor pro nápady, úkoly a informace.
+          Poznámky nejsou totéž co dlouhodobá paměť.
+        </p>
+
+        <input id="note-title"
+          placeholder="Název poznámky">
+
+        <textarea id="note-content"
+          placeholder="Obsah poznámky..."></textarea>
+
+        <button class="primary" id="save-note">
+          Uložit poznámku
+        </button>
+
+        <button class="secondary hidden" id="cancel-note">
+          Zrušit úpravu
+        </button>
+
+      </div>
+
+      <div class="panel">
+        <h2>Uložené poznámky</h2>
+        <div id="notes-list">Načítám...</div>
+      </div>
+
+    </section>
+
+    <!-- PAMĚŤ -->
+
+    <section class="view" id="view-memory"><div class="section-hero"><div><div class="section-kicker">03 / SECOND BRAIN</div><h2>Dlouhodobá paměť</h2><p>Propojený osobní kontext E.L.IO.</p></div><div class="section-art"><svg viewBox="0 0 180 130" fill="none" aria-hidden="true"><g stroke="#4edcff" stroke-width="1.5"><path d="M90 25C72 4 43 12 38 33 12 34 8 65 25 78 17 102 48 122 67 107 76 123 90 112 90 98V25ZM90 25C108 4 137 12 142 33 168 34 172 65 155 78 163 102 132 122 113 107 104 123 90 112 90 98M38 33L60 48 45 76 67 107M142 33L120 48 135 76 113 107M60 48L90 64 120 48M45 76L90 90 135 76M90 64V90"/></g><g fill="#b9faff"><circle cx="38" cy="33" r="3"/><circle cx="60" cy="48" r="3"/><circle cx="45" cy="76" r="3"/><circle cx="67" cy="107" r="3"/><circle cx="142" cy="33" r="3"/><circle cx="120" cy="48" r="3"/><circle cx="135" cy="76" r="3"/><circle cx="113" cy="107" r="3"/><circle cx="90" cy="64" r="3"/><circle cx="90" cy="90" r="3"/></g></svg></div></div><div class="memory-categories"><button data-category="general"><i></i>Obecné</button><button data-category="work"><i></i>Práce</button><button data-category="personal"><i></i>Osobní</button><button data-category="plans"><i></i>Plány</button></div>
+
+      <div class="panel">
+        <h2>Dlouhodobá paměť</h2>
+
+        <p class="muted">
+          Informace, které má E.L.IO. používat
+          jako dlouhodobý osobní kontext.
+        </p>
+
+        <textarea id="memoryText"
+          placeholder="Co si mám zapamatovat?"></textarea>
+
+        <select id="category">
+          <option value="general">Obecné</option>
+          <option value="work">Práce</option>
+          <option value="personal">Osobní</option>
+          <option value="plans">Plány</option>
+        </select>
+
+        <button class="primary" id="saveBtn">
+          Uložit do paměti
+        </button>
+      </div>
+
+      <div class="panel">
+        <h2>Uložené vzpomínky</h2>
+        <div id="memories">Načítám...</div>
+      </div>
+
+    </section>
+
+    <!-- HLAS -->
+
+    <section class="view" id="view-voice">
+
+      <div class="panel voice-screen">
+
+        <div class="section-kicker">04 / LIVE INTERFACE</div><h2>Hlasový režim</h2>
+
+        <p class="muted">
+          Komunikuj s E.L.IO. pomocí hlasu.
+        </p>
+
+        <div class="voice-orb" id="voice-orb">◈</div>
+
+        <div class="voice-wave" aria-hidden="true"><i style="--i:0;--h:17px"></i><i style="--i:1;--h:21px"></i><i style="--i:2;--h:26px"></i><i style="--i:3;--h:30px"></i><i style="--i:4;--h:33px"></i><i style="--i:5;--h:36px"></i><i style="--i:6;--h:39px"></i><i style="--i:7;--h:41px"></i><i style="--i:8;--h:42px"></i><i style="--i:9;--h:42px"></i><i style="--i:10;--h:42px"></i><i style="--i:11;--h:41px"></i><i style="--i:12;--h:39px"></i><i style="--i:13;--h:36px"></i><i style="--i:14;--h:33px"></i><i style="--i:15;--h:30px"></i><i style="--i:16;--h:26px"></i><i style="--i:17;--h:21px"></i><i style="--i:18;--h:17px"></i></div><p id="voice-status" class="muted">
+          Hlasový režim připraven.
+        </p>
+
+        <button class="primary" id="voice-start">
+          🎙 Začít mluvit
+        </button>
+
+        <button class="secondary" id="voice-stop">
+          Zastavit poslech
+        </button>
+
+        <div style="max-width:600px;margin:25px auto 0;text-align:left">
+          <textarea id="voice-input"
+            placeholder="Zde se zobrazí rozpoznaná řeč..."></textarea>
+
+          <button class="primary full" id="voice-send">
+            Odeslat zprávu
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NASTAVENÍ -->
+
+    <section class="view" id="view-settings"><div class="section-hero"><div><div class="section-kicker">05 / SYSTEM</div><h2>Nastavení systému</h2><p>Přizpůsob si vlastní inteligenci.</p></div><div class="section-art"><svg viewBox="0 0 180 130" fill="none" stroke="#62dfff" stroke-width="1.5" aria-hidden="true"><circle cx="90" cy="65" r="44"/><circle cx="90" cy="65" r="25"/><circle cx="90" cy="65" r="9"/><path d="M90 9v20M90 101v20M34 65h20M126 65h20M50 25l14 14m52 52 14 14M50 105l14-14m52-52 14-14"/></svg></div></div>
+
+      <div class="panel">
+
+        <h2>Nastavení E.L.IO.</h2>
+
+        <div class="settings-row">
+          <div>
+            <strong>Hlasový výstup</strong>
+            <div class="muted">Čtení odpovědí nahlas</div>
+          </div>
+          <button class="secondary" id="settings-voice">
+            Zapnuto
+          </button>
+        </div>
+
+        <div class="settings-row">
+          <div>
+            <strong>Rychlost hlasu</strong>
+            <div class="muted">Tempo hlasového výstupu</div>
+          </div>
+          <select id="voice-rate" style="width:105px">
+            <option value="0.8">0.8×</option>
+            <option value="0.9">0.9×</option>
+            <option value="1" selected>1.0×</option>
+            <option value="1.1">1.1×</option>
+            <option value="1.2">1.2×</option>
+          </select>
+        </div>
+
+        <div class="settings-row">
+          <div>
+            <strong>Účet</strong>
+            <div class="muted">Odhlášení z aplikace</div>
+          </div>
+          <button class="secondary" id="logout-settings">
+            Odhlásit
+          </button>
+        </div>
+
+      </div>
+
+      <div class="panel">
+        <h2>O E.L.IO.</h2>
+        <div class="logo" style="font-size:27px">
+          E.L.IO.
+        </div>
+        <p class="muted">
+          Evolving – Learning – Intelligence – Organism
+        </p>
+        <p class="muted">
+          Personal Intelligence Ecosystem
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- MOBILNÍ NAVIGACE -->
+
+  <nav id="mobile-nav">
+    <button class="active" data-view="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z"/></svg>Chat
+    </button>
+    <button data-view="archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/></svg>Archiv
+    </button>
+    <button data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>Poznámky
+    </button>
+    <button data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg>Paměť
+    </button>
+    <button data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg>Hlas
+    </button>
+    <button data-view="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m12 2 2 3 4-1 1 4 3 2-2 4 1 4-4 1-3 3-3-3-4 1-1-4-3-2 2-4-1-4 4-1z"/></svg>Nastavení
+    </button>
+  </nav>
+
+</section>
+
+<script type="module">
+
+import { createClient } from
+'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+const URL = 'https://oylhcogvkexrmstzvytp.supabase.co';
+
+const KEY = 'sb_publishable_cop9Jy8Q6Ye0cAHy9325uA_LL1cF9jz';
+
+const db = createClient(URL, KEY);
+
+const $ = id => document.getElementById(id);
+
+let currentUserId = null;
+let currentConversationId = null;
+let editingNoteId = null;
+
+let voiceEnabled = true;
+let voiceRate = 1;
+
+let isSending = false;
+let authBusy = false;
+let isListening = false;
+let recognition = null;
+
+let initializedUserId = null;
+let loadingUserId = null;
+
+function setStatus(message){
+  const target=$('app').classList.contains('hidden')?$('status'):$('app-status');target.textContent=tr(message);
+}
+
+function escapeHTML(value){
+  return String(value ?? '').replace(/[&<>"']/g,char=>({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  })[char]);
+}
+
+function formatDate(value){
+  if(!value) return '';
+  return new Intl.DateTimeFormat(lang.value==='en'?'en-GB':'cs-CZ',{
+    day:'2-digit',
+    month:'2-digit',
+    year:'numeric',
+    hour:'2-digit',
+    minute:'2-digit',
+    timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone
+  }).format(new Date(value));
+}
+
+const lang = $('authLang');
+function localizeLogin(){
+  const en = lang.value === 'en';
+  $('login').lang = lang.value;
+  $('forgotPasswordBtn').title = en ? 'Password recovery is not available yet' : 'Obnova hesla zatím není dostupná';
+  document.querySelectorAll('#login [data-en]').forEach(el=>{
+    const key = el.tagName === 'INPUT' ? 'placeholder' : 'textContent';
+    el.dataset.cs ||= el[key];
+    el[key] = el.dataset[lang.value];
+    if(key === 'placeholder') el.setAttribute('aria-label',el[key]);
+  });
+  document.querySelectorAll('.entry button').forEach(b=>b.setAttribute('aria-label',en?'Show password':'Zobrazit heslo'));
+  setStatus('');
+}
+const translations=new Map([["HLAVNÍ PROSTŘEDÍ","MAIN WORKSPACE"],["OSOBNÍ PROSTOR","PERSONAL SPACE"],["ROZHRANÍ","INTERFACE"],["Konverzace","Conversations"],["Archiv","Archive"],["Poznámky","Notes"],["Dlouhodobá paměť","Long-term memory"],["Paměť","Memory"],["Hlasový režim","Voice mode"],["Hlas","Voice"],["Nastavení","Settings"],["↪ Odhlásit se","↪ Sign out"],["Osobní inteligence","Personal intelligence"],["Ukázková konverzace","Demo conversation"],["＋ Nový rozhovor","+ New chat"],["Jak ti dnes mohu pomoci?","How can I help you today?"],["Tvůj prostor pro myšlenky, práci a objevování.","Your space for ideas, work and discovery."],["Začni rozhovor","Start a conversation"],["Moje paměť","My memory"],["Osobní kontext","Personal context"],["Zachyť myšlenku","Capture an idea"],["Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?","Hello. I am E.L.IO. How can I help you today?"],["Napiš zprávu...","Write a message..."],["Odeslat","Send"],["🎙 Mikrofon","🎙 Microphone"],["🔊 Hlas zapnutý","🔊 Voice on"],["Archiv konverzací","Conversation archive"],["Všechny rozhovory na jednom místě.","All conversations in one place."],["Tvoje předchozí rozhovory na jednom místě.","Your previous conversations in one place."],["Hledat v názvech rozhovorů...","Search conversation titles..."],["Ukázkový archiv","Demo archive"],["Osobní pracovní prostor","Personal workspace"],["Nápady, úkoly a myšlenky.","Ideas, tasks and thoughts."],["Moje poznámky","My notes"],["Samostatný prostor pro nápady, úkoly a informace. Poznámky nejsou totéž co dlouhodobá paměť.","A separate space for ideas, tasks and information. Notes are not long-term memory."],["Název poznámky","Note title"],["Obsah poznámky...","Note content..."],["Uložit poznámku","Save note"],["Zrušit úpravu","Cancel editing"],["Uložené poznámky","Saved notes"],["Načítám...","Loading..."],["Propojený osobní kontext E.L.IO.","Connected personal context for E.L.IO."],["Obecné","General"],["Práce","Work"],["Osobní","Personal"],["Plány","Plans"],["Informace, které má E.L.IO. používat jako dlouhodobý osobní kontext.","Information E.L.IO. should use as long-term personal context."],["Co si mám zapamatovat?","What should I remember?"],["Uložit do paměti","Save to memory"],["Uložené vzpomínky","Saved memories"],["Komunikuj s E.L.IO. pomocí hlasu.","Talk to E.L.IO. using your voice."],["Hlasový režim připraven.","Voice mode ready."],["🎙 Začít mluvit","🎙 Start speaking"],["Zastavit poslech","Stop listening"],["Zde se zobrazí rozpoznaná řeč...","Recognized speech appears here..."],["Odeslat zprávu","Send message"],["Nastavení systému","System settings"],["Přizpůsob si vlastní inteligenci.","Customize your personal intelligence."],["Nastavení E.L.IO.","E.L.IO. settings"],["Hlasový výstup","Voice output"],["Čtení odpovědí nahlas","Read responses aloud"],["Zapnuto","On"],["Vypnuto","Off"],["Rychlost hlasu","Voice speed"],["Tempo hlasového výstupu","Speech playback speed"],["Účet","Account"],["Odhlášení z aplikace","Sign out of the app"],["Odhlásit","Sign out"],["O E.L.IO.","About E.L.IO."],["Smazat","Delete"],["Ukázka animace poslechu","Listening animation demo"],["Pouze vizuální náhled – bez připojení k produkci.","Visual preview only — not connected to production."],["Toto je ukázková odpověď. Náhled není připojen k AI ani databázi.","This is a demo response. The preview is not connected to AI or a database."],["Ukázková archivovaná konverzace.","Demo archived conversation."],["Návrh rozhraní","Interface design"],["Plán projektu","Project plan"],["Nové nápady","New ideas"],["Nový nápad","New idea"],["Ukázková poznámka pro pracovní prostor.","Demo workspace note."],["Preference designu","Design preferences"],["general","General"]]);const extra=[['Nový rozhovor','New chat'],['🔇 Hlas vypnutý','🔇 Voice off'],['Uložit změny','Save changes'],['Upravit','Edit'],['E.L.IO. přemýšlí...','E.L.IO. is thinking...'],['Načítám archiv...','Loading archive...'],['Zatím tu nic není.','Nothing here yet.'],['Zatím nemáš žádné poznámky.','No notes yet.'],['Žádné odpovídající konverzace.','No matching conversations.'],['E.L.IO. je připraveno.','E.L.IO. is ready.'],['Načítám osobní prostředí E.L.IO...','Loading your E.L.IO. workspace...'],['Informace uložena do paměti.','Saved to memory.'],['Poznámka byla uložena.','Note saved.'],['Vzpomínka smazána.','Memory deleted.'],['Poznámka smazána.','Note deleted.'],['Opravdu smazat tuto vzpomínku?','Delete this memory?'],['Opravdu smazat tuto poznámku?','Delete this note?'],['Poslouchám...','Listening...'],['🔴 Poslouchám...','🔴 Listening...'],['Poslech zastaven.','Listening stopped.'],['Ahoj. Jsem E.L.IO. Co dnes potřebuješ?','Hello. I am E.L.IO. What do you need today?']];extra.forEach(([a,b])=>translations.set(a,b));function tr(s){return lang.value==='en'?(translations.get(s)||s):s;}const reverseTranslations=new Map([...translations].map(([a,b])=>[b,a]));const originals=new WeakMap();function localizeApp(){document.documentElement.lang=lang.value;$('elio-lang').value=lang.value;const w=document.createTreeWalker($('app'),NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const e=n.parentElement;if(!e||e.closest('svg,#elio-lang,#chat-messages,#conversation-title,#notes-list,#memories,#archive-list'))continue;const raw=n.nodeValue.trim().replace(/\s+/g,' ');const key=translations.has(raw)?raw:reverseTranslations.get(raw);if(key){const v=lang.value==='en'?translations.get(key):key;if(n.nodeValue!==v)n.nodeValue=v;}}document.querySelectorAll('#app [placeholder]').forEach(e=>{e.dataset.originalPlaceholder||=e.placeholder;const v=lang.value==='en'?(translations.get(e.dataset.originalPlaceholder)||e.dataset.originalPlaceholder):e.dataset.originalPlaceholder;if(e.placeholder!==v)e.placeholder=v;});}function changeLanguage(){try{localStorage.setItem('elio-language',lang.value)}catch(e){}localizeLogin();localizeApp();}try{lang.value=localStorage.getItem('elio-language')==='en'?'en':'cs'}catch(e){}lang.onchange=changeLanguage;$('elio-lang').onchange=()=>{lang.value=$('elio-lang').value;changeLanguage()};localizeLogin();localizeApp();new MutationObserver(()=>localizeApp()).observe($('app'),{childList:true,subtree:true,characterData:true});document.querySelectorAll('[data-category]').forEach(b=>b.onclick=()=>{$('category').value=b.dataset.category;document.querySelectorAll('[data-category]').forEach(e=>e.classList.toggle('selected',e===b));$('memoryText').focus()});
+document.querySelectorAll('.entry button').forEach(b=>{
+  b.onclick=()=>{
+    const input=$(b.getAttribute('aria-controls'));
+    input.type=input.type==='password'?'text':'password';
+    b.setAttribute('aria-pressed',String(input.type==='text'));
+  };
+});
+$('login').addEventListener('keydown',e=>{
+  if(e.key==='Enter' && e.target.tagName==='INPUT' && !e.isComposing){
+    e.preventDefault();
+    $(e.target.closest('#register-form')?'registerBtn':'loginBtn').click();
+  }
+});
+function showAuthMode(mode){
+  if(authBusy && mode==='register') return;
+  setStatus('');
+  $('showLoginBtn').classList.toggle('hidden',mode==='login');
+  document.querySelectorAll('.entry button').forEach(b=>{
+    $(b.getAttribute('aria-controls')).type='password';
+    b.setAttribute('aria-pressed','false');
+  });
+  const registering = mode === 'register';
+
+  $('login-form').classList.toggle('hidden',registering);
+  $('register-form').classList.toggle('hidden',!registering);
+}
+
+$('showRegisterBtn').addEventListener('click',()=>{
+  showAuthMode('register');
+});
+
+$('showLoginBtn').addEventListener('click',()=>{
+  showAuthMode('login');
+});
+
+// NAVIGACE
+
+const pageTitles = {
+  chat:'Konverzace',
+  archive:'Archiv konverzací',
+  notes:'Moje poznámky',
+  memory:'Dlouhodobá paměť',
+  voice:'Hlasový režim',
+  settings:'Nastavení'
+};
+
+function showView(name){
+  if(!pageTitles[name]) return;
+
+  document.querySelectorAll('.view').forEach(view=>{
+    view.classList.remove('active');
+  });
+
+  $('view-'+name).classList.add('active');
+
+  document.querySelectorAll('[data-view]').forEach(button=>{
+    button.classList.toggle(
+      'active',
+      button.dataset.view === name && !button.closest('.quick-actions')
+    );
+  });
+
+  $('page-title').textContent = lang.value==='en'?(translations.get(pageTitles[name])||pageTitles[name]):pageTitles[name];
+
+  if(name === 'archive') loadArchive();
+  if(name === 'notes') loadNotes();
+  if(name === 'memory') loadMemories();
+}
+
+document.querySelectorAll('[data-view]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    showView(button.dataset.view);
+  });
+});
+
+// PAMĚŤ
+
+async function loadMemories(){
+  if(!currentUserId) return;
+
+  $('memories').textContent = 'Načítám...';
+
+  const {data,error} = await db
+    .from('memories')
+    .select('id,content,category,created_at')
+    .eq('user_id',currentUserId)
+    .order('created_at',{ascending:false});
+
+  if(error){
+    $('memories').textContent = 'Chyba načítání paměti.';
+    console.error(error);
+    return;
+  }
+
+  if(!data.length){
+    $('memories').textContent = 'Zatím tu nic není.';
+    return;
+  }
+
+  $('memories').innerHTML = data.map(item=>`
+    <div class="item">
+      <div>${escapeHTML(item.content)}</div>
+      <small>
+        ${escapeHTML(item.category || 'general')}
+        · ${escapeHTML(formatDate(item.created_at))}
+      </small>
+      <div class="item-actions">
+        <button class="danger" data-delete-memory="${escapeHTML(item.id)}">
+          Smazat
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+$('saveBtn').addEventListener('click',async()=>{
+  const content = $('memoryText').value.trim();
+
+  if(!content){
+    setStatus('Nejdřív napiš informaci.');
+    return;
+  }
+
+  if(!currentUserId) return;
+
+  $('saveBtn').disabled = true;
+
+  try{
+    const {error} = await db.from('memories').insert({
+      content,
+      category:$('category').value,
+      user_id:currentUserId
+    });
+
+    if(error) throw error;
+
+    $('memoryText').value = '';
+    setStatus('Informace uložena do paměti.');
+    await loadMemories();
+
+  }catch(error){
+    setStatus('Chyba ukládání: '+error.message);
+  }finally{
+    $('saveBtn').disabled = false;
+  }
+});
+
+$('memories').addEventListener('click',async event=>{
+  const id = event.target.dataset.deleteMemory;
+  if(!id) return;
+
+  if(!confirm(tr('Opravdu smazat tuto vzpomínku?'))) return;
+
+  const {error} = await db
+    .from('memories')
+    .delete()
+    .eq('id',id)
+    .eq('user_id',currentUserId);
+
+  if(error){
+    setStatus('Chyba mazání: '+error.message);
+    return;
+  }
+
+  await loadMemories();
+  setStatus('Vzpomínka smazána.');
+});
+
+// POZNÁMKY
+
+function resetNoteEditor(){
+  editingNoteId = null;
+  $('note-title').value = '';
+  $('note-content').value = '';
+  $('save-note').textContent = 'Uložit poznámku';
+  $('cancel-note').classList.add('hidden');
+}
+
+async function loadNotes(){
+  if(!currentUserId) return;
+
+  $('notes-list').textContent = 'Načítám...';
+
+  const {data,error} = await db
+    .from('notes')
+    .select('id,title,content,created_at,updated_at')
+    .eq('user_id',currentUserId)
+    .order('updated_at',{ascending:false});
+
+    if(error){
+    const reason = [
+      error.code,
+      error.message,
+      error.details,
+      error.hint
+    ].filter(Boolean).join(' | ');
+
+    $('notes-list').textContent =
+      'Chyba načítání poznámek: ' + (reason || 'Neznámá chyba');
+
+    console.error('E.L.IO. NOTES ERROR:', error);
+    return;
+  }
+
+  if(!data.length){
+    $('notes-list').textContent = 'Zatím nemáš žádné poznámky.';
+    return;
+  }
+
+  $('notes-list').innerHTML = data.map(note=>`
+    <div class="item">
+      <strong>${escapeHTML(note.title)}</strong>
+      <div style="white-space:pre-wrap;margin-top:8px">
+        ${escapeHTML(note.content)}
+      </div>
+      <small>Upraveno: ${escapeHTML(formatDate(note.updated_at))}</small>
+      <div class="item-actions">
+        <button class="secondary" data-edit-note="${escapeHTML(note.id)}">
+          Upravit
+        </button>
+        <button class="danger" data-delete-note="${escapeHTML(note.id)}">
+          Smazat
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+$('save-note').addEventListener('click',async()=>{
+  const title = $('note-title').value.trim() || 'Nová poznámka';
+  const content = $('note-content').value.trim();
+
+  if(!currentUserId) return;
+
+  $('save-note').disabled = true;
+
+  try{
+    let result;
+
+    if(editingNoteId){
+      result = await db.from('notes')
+        .update({
+          title,
+          content,
+          updated_at:new Date().toISOString()
+        })
+        .eq('id',editingNoteId)
+        .eq('user_id',currentUserId);
+    }else{
+      result = await db.from('notes').insert({
+        title,
+        content,
+        user_id:currentUserId
+      });
+    }
+
+    if(result.error) throw result.error;
+
+    resetNoteEditor();
+    await loadNotes();
+
+    setStatus('Poznámka byla uložena.');
+
+  }catch(error){
+    setStatus('Chyba poznámky: '+error.message);
+  }finally{
+    $('save-note').disabled = false;
+  }
+});
+
+$('cancel-note').addEventListener('click',resetNoteEditor);
+
+$('notes-list').addEventListener('click',async event=>{
+  const editId = event.target.dataset.editNote;
+  const deleteId = event.target.dataset.deleteNote;
+
+  if(editId){
+    const {data,error} = await db
+      .from('notes')
+      .select('*')
+      .eq('id',editId)
+      .eq('user_id',currentUserId)
+      .single();
+
+    if(error || !data){
+      setStatus('Poznámku se nepodařilo načíst.');
+      return;
+    }
+
+    editingNoteId = data.id;
+    $('note-title').value = data.title || '';
+    $('note-content').value = data.content || '';
+    $('save-note').textContent = 'Uložit změny';
+    $('cancel-note').classList.remove('hidden');
+
+    window.scrollTo({top:0,behavior:'smooth'});
+    return;
+  }
+
+  if(deleteId){
+    if(!confirm(tr('Opravdu smazat tuto poznámku?'))) return;
+
+    const {error} = await db
+      .from('notes')
+      .delete()
+      .eq('id',deleteId)
+      .eq('user_id',currentUserId);
+
+    if(error){
+      setStatus('Chyba mazání: '+error.message);
+      return;
+    }
+
+    if(editingNoteId === deleteId) resetNoteEditor();
+
+    await loadNotes();
+    setStatus('Poznámka smazána.');
+  }
+});
+
+// KONVERZACE
+
+function clearChat(){
+  document.querySelector('.chat-panel').classList.add('command-home');
+  $('chat-messages').innerHTML = '';
+}
+
+function addChatMessage(role,content,createdAt){
+  if(role==='user'||createdAt) document.querySelector('.chat-panel').classList.remove('command-home');
+  const date=new Date(createdAt||Date.now());
+  const previous=$('chat-messages').querySelector('.chat-message:last-child .message-time');
+  const minutes=previous?Math.floor((date-new Date(previous.dataset.timestamp))/60000):0;
+  if(minutes>=30){const gap=document.createElement('div');gap.className='time-gap';gap.textContent=(lang.value==='en'?'Gap: ':'Prodleva: ')+Math.floor(minutes/60)+' h '+minutes%60+' min';$('chat-messages').append(gap);}
+  const p = document.createElement('div');
+
+  p.className = 'chat-message '+
+    (role === 'user' ? 'chat-user':'chat-assistant');
+
+  const text = document.createElement('div');
+
+  text.textContent =
+    (role === 'user' ? 'Ty: ':'E.L.IO.: ')+content;
+
+  const time = document.createElement('small');
+
+  time.className = 'message-time';
+  time.dataset.timestamp=date.toISOString();
+  time.textContent = formatDate(createdAt || new Date().toISOString());
+
+  p.appendChild(text);
+  p.appendChild(time);
+
+  $('chat-messages').appendChild(p);
+
+  $('chat-messages').scrollTop =
+    $('chat-messages').scrollHeight;
+}
+
+async function createConversation(){
+  if(!currentUserId) throw new Error('Uživatel není přihlášen.');
+
+  const {data,error} = await db
+    .from('conversations')
+    .insert({
+      user_id:currentUserId,
+      title:'Nový rozhovor'
+    })
+    .select('id,title,updated_at')
+    .single();
+
+  if(error) throw error;
+
+  currentConversationId = data.id;
+
+  clearChat();
+
+  $('conversation-title').textContent = data.title;
+
+  addChatMessage(
+    'assistant',
+    tr('Ahoj. Jsem E.L.IO. Co dnes potřebuješ?')
+  );
+
+  return data;
+}
+
+async function loadConversation(id){
+  if(!currentUserId) return;
+
+  const {data:conversation,error:conversationError} = await db
+    .from('conversations')
+    .select('id,title,updated_at')
+    .eq('id',id)
+    .eq('user_id',currentUserId)
+    .single();
+
+  if(conversationError) throw conversationError;
+
+  const {data:messages,error:messagesError} = await db
+    .from('messages')
+    .select('id,role,content,created_at')
+    .eq('conversation_id',id)
+    .eq('user_id',currentUserId)
+    .order('created_at',{ascending:true});
+
+  if(messagesError) throw messagesError;
+
+  currentConversationId = conversation.id;
+
+  $('conversation-title').textContent =
+    conversation.title || 'Nový rozhovor';
+
+  clearChat();
+
+  if(!messages.length){
+    addChatMessage(
+      'assistant',
+      tr('Ahoj. Jsem E.L.IO. Co dnes potřebuješ?')
+    );
+  }else{
+    messages.forEach(message=>{
+      addChatMessage(
+        message.role,
+        message.content,
+        message.created_at
+      );
+    });
+  }
+
+  showView('chat');
+}
+
+async function loadLatestConversation(){
+  const {data,error} = await db
+    .from('conversations')
+    .select('id')
+    .eq('user_id',currentUserId)
+    .order('updated_at',{ascending:false})
+    .limit(1)
+    .maybeSingle();
+
+  if(error) throw error;
+
+  if(data){
+    await loadConversation(data.id);
+  }else{
+    await createConversation();
+  }
+}
+
+// ARCHIV
+
+async function loadArchive(){
+  if(!currentUserId) return;
+
+  $('archive-list').textContent = 'Načítám archiv...';
+
+  const {data,error} = await db
+    .from('conversations')
+    .select('id,title,updated_at')
+    .eq('user_id',currentUserId)
+    .order('updated_at',{ascending:false})
+    .limit(100);
+
+  if(error){
+    $('archive-list').textContent = 'Chyba načítání archivu.';
+    console.error(error);
+    return;
+  }
+
+  const search = $('archive-search').value.trim().toLowerCase();
+
+  const filtered = data.filter(item=>
+    (item.title || 'Nový rozhovor').toLowerCase().includes(search)
+  );
+
+  if(!filtered.length){
+    $('archive-list').textContent =
+      'Žádné odpovídající konverzace.';
+    return;
+  }
+
+  $('archive-list').innerHTML = filtered.map(item=>`
+    <button class="archive-item"
+      data-open-conversation="${escapeHTML(item.id)}">
+      <strong>${escapeHTML(item.title || 'Nový rozhovor')}</strong>
+      <small>${escapeHTML(formatDate(item.updated_at))}</small>
+    </button>
+  `).join('');
+}
+
+$('archive-search').addEventListener('input',()=>{
+  loadArchive();
+});
+
+$('archive-list').addEventListener('click',async event=>{
+  const id = event.target.closest('[data-open-conversation]')
+    ?.dataset.openConversation;
+
+  if(!id || isSending) return;
+
+  try{
+    await loadConversation(id);
+  }catch(error){
+    setStatus('Chyba otevření rozhovoru: '+error.message);
+  }
+});
+
+$('new-chat').addEventListener('click',async()=>{
+  if(isSending) return;
+
+  $('new-chat').disabled = true;
+  $('chat-status').textContent = 'Vytvářím rozhovor...';
+
+  try{
+    await createConversation();
+    $('chat-status').textContent = '';
+  }catch(error){
+    $('chat-status').textContent = 'Chyba: '+error.message;
+  }finally{
+    $('new-chat').disabled = false;
+  }
+});
+
+// HLASOVÝ VÝSTUP
+
+function speakText(text){
+  if(!voiceEnabled || !('speechSynthesis' in window)) return;
+
+  window.speechSynthesis.cancel();
+
+  const utterance = new SpeechSynthesisUtterance(text);
+
+  utterance.lang = lang.value==='en'?'en-GB':'cs-CZ';
+  utterance.rate = voiceRate;
+  utterance.pitch = 1;
+
+  const voices = window.speechSynthesis.getVoices();
+
+  const czechVoice = voices.find(voice=>
+    voice.lang.toLowerCase().startsWith(lang.value)
+  );
+
+  if(czechVoice) utterance.voice = czechVoice;
+
+  window.speechSynthesis.speak(utterance);
+}
+
+function updateVoiceButtons(){
+  $('voice-toggle').textContent = voiceEnabled
+    ? '🔊 Hlas zapnutý':'🔇 Hlas vypnutý';
+
+  $('settings-voice').textContent = voiceEnabled
+    ? 'Zapnuto':'Vypnuto';
+}
+
+function toggleVoice(){
+  voiceEnabled = !voiceEnabled;
+
+  updateVoiceButtons();
+
+  if(!voiceEnabled && 'speechSynthesis' in window){
+    window.speechSynthesis.cancel();
+  }
+}
+
+$('voice-toggle').addEventListener('click',toggleVoice);
+$('settings-voice').addEventListener('click',toggleVoice);
+
+$('voice-rate').addEventListener('change',()=>{
+  voiceRate = Number($('voice-rate').value);
+});
+
+// ODESÍLÁNÍ CHATU
+
+async function sendChatMessage(message){
+  message = message.trim();
+
+  if(!message || isSending) return;
+
+  if(!currentUserId || !currentConversationId){
+    $('chat-status').textContent = 'Rozhovor ještě není připraven.';
+    return;
+  }
+
+  isSending = true;
+
+  $('chat-send').disabled = true;
+  $('chat-mic').disabled = true;
+  $('new-chat').disabled = true;
+
+  addChatMessage('user',message);
+
+  $('chat-input').value = '';
+  $('chat-status').textContent = 'E.L.IO. přemýšlí...';
+
+  try{
+    const conversationId = currentConversationId;
+
+    const {data,error} = await db.functions.invoke('elio-chat',{
+      body:{
+        message,
+        conversation_id:conversationId,
+        language:lang.value,
+        timezone:Intl.DateTimeFormat().resolvedOptions().timeZone
+      }
+    });
+
+    if(error) throw error;
+    if(data?.error) throw new Error(data.error);
+    if(!data?.answer) throw new Error('Server nevrátil odpověď.');
+
+    if(currentConversationId===conversationId) addChatMessage('assistant',data.answer);
+
+    $('chat-status').textContent = '';
+
+    speakText(data.answer);
+
+    const {data:conversation} = await db
+      .from('conversations')
+      .select('title')
+      .eq('id',conversationId)
+      .eq('user_id',currentUserId)
+      .maybeSingle();
+
+    if(conversation?.title && currentConversationId === conversationId){
+      $('conversation-title').textContent = conversation.title;
+    }
+
+  }catch(error){
+    $('chat-status').textContent = 'Chyba: '+error.message;
+
+    try{
+      await loadConversation(currentConversationId);
+    }catch(reloadError){
+      console.error(reloadError);
+    }
+
+  }finally{
+    isSending = false;
+    $('chat-send').disabled = false;
+    $('chat-mic').disabled = false;
+    $('new-chat').disabled = false;
+  }
+}
+
+$('chat-send').addEventListener('click',()=>{
+  sendChatMessage($('chat-input').value);
+});
+
+$('chat-input').addEventListener('keydown',event=>{
+  if(event.key === 'Enter' && !event.shiftKey){
+    event.preventDefault();
+    sendChatMessage($('chat-input').value);
+  }
+});
+
+// ROZPOZNÁVÁNÍ ŘEČI
+
+const SpeechRecognition =
+  window.SpeechRecognition || window.webkitSpeechRecognition;
+
+if(SpeechRecognition){
+  recognition = new SpeechRecognition();
+
+  recognition.lang = lang.value==='en'?'en-GB':'cs-CZ';
+  recognition.continuous = false;
+  recognition.interimResults = false;
+  recognition.maxAlternatives = 1;
+
+  recognition.onstart = ()=>{
+    isListening = true;
+
+    $('chat-mic').classList.add('listening');
+    $('chat-mic').textContent = '🔴 Poslouchám...';
+
+    $('voice-orb').classList.add('active');
+
+    $('chat-status').textContent = 'Mluv na E.L.IO...';
+    $('voice-status').textContent = 'Poslouchám...';
+  };
+
+  recognition.onresult = event=>{
+    const transcript = event.results[0][0].transcript.trim();
+
+    if(!transcript) return;
+
+    $('chat-input').value = transcript;
+    $('voice-input').value = transcript;
+
+    $('voice-status').textContent =
+      'Rozpoznáno: '+transcript;
+
+    sendChatMessage(transcript);
+  };
+
+  recognition.onerror = event=>{
+    const errors = {
+      'not-allowed':'Povol přístup k mikrofonu.',
+      'no-speech':'Neslyšel jsem žádnou řeč.',
+      'network':'Problém se sítí při rozpoznávání.',
+      'audio-capture':'Mikrofon se nepodařilo otevřít.'
+    };
+
+    const message = errors[event.error] || event.error;
+
+    $('chat-status').textContent = message;
+    $('voice-status').textContent = message;
+  };
+
+  recognition.onend = ()=>{
+    isListening = false;
+
+    $('chat-mic').classList.remove('listening');
+    $('chat-mic').textContent = '🎙 Mikrofon';
+
+    $('voice-orb').classList.remove('active');
+  };
+}
+
+function startListening(){
+  if(!recognition){
+    $('chat-status').textContent =
+      'Tento prohlížeč nepodporuje rozpoznávání řeči.';
+    $('voice-status').textContent =
+      'Hlasové rozpoznávání není podporováno.';
+    return;
+  }
+
+  if(isListening){
+    recognition.stop();
+    return;
+  }
+
+  try{
+    recognition.lang=lang.value==='en'?'en-GB':'cs-CZ';
+    recognition.start();
+  }catch(error){
+    $('chat-status').textContent =
+      'Mikrofon se nepodařilo spustit.';
+  }
+}
+
+$('chat-mic').addEventListener('click',startListening);
+$('voice-start').addEventListener('click',startListening);
+
+$('voice-stop').addEventListener('click',()=>{
+  if(isListening && recognition) recognition.stop();
+
+  $('voice-status').textContent = 'Poslech zastaven.';
+});
+
+// ODESLÁNÍ Z HLASOVÉHO REŽIMU
+
+$('voice-send').addEventListener('click',()=>{
+  const message = $('voice-input').value.trim();
+
+  if(!message) return;
+
+  $('voice-input').value = '';
+  showView('chat');
+  sendChatMessage(message);
+});
+
+// AUTH
+
+function showLoggedOut(){
+  currentUserId = null;
+  initializedUserId = null;
+  loadingUserId = null;
+  currentConversationId = null;
+
+  $('app').classList.add('hidden');
+  $('login').classList.remove('hidden');
+
+  clearChat();
+
+  $('conversation-title').textContent = '';
+
+  window.speechSynthesis?.cancel();
+
+  if(isListening && recognition){
+    recognition.stop();
+  }
+
+  showAuthMode('login');
+}
+
+async function showSession(session){
+  if(!session){
+    showLoggedOut();
+    return;
+  }
+
+  const userId = session.user.id;
+
+  $('login').classList.add('hidden');
+  $('app').classList.remove('hidden');
+
+  if(initializedUserId === userId || loadingUserId === userId){
+    return;
+  }
+
+  loadingUserId = userId;
+  currentUserId = userId;
+  currentConversationId = null;
+
+  setStatus('Načítám osobní prostředí E.L.IO...');
+
+  try{
+    await Promise.all([
+      loadMemories(),
+      loadLatestConversation()
+    ]);
+
+    await loadNotes();
+
+    initializedUserId = userId;
+
+    setStatus('E.L.IO. je připraveno.');
+
+  }catch(error){
+    console.error(error);
+
+    setStatus('Chyba inicializace: '+error.message);
+
+    $('conversation-title').textContent =
+      'Rozhovor se nepodařilo načíst.';
+
+  }finally{
+    if(loadingUserId === userId){
+      loadingUserId = null;
+    }
+  }
+}
+
+// PŘIHLÁŠENÍ
+
+$('loginBtn').addEventListener('click',async()=>{
+  if(authBusy) return;
+
+  const email = $('email').value.trim();
+  const password = $('password').value;
+
+  if(!email || !password){
+    setStatus((lang.value==='en'?'Enter your email and password.':'Vyplň e-mail a heslo.'));
+    return;
+  }
+
+  authBusy = true;
+  $('loginBtn').disabled = true;
+
+  setStatus((lang.value==='en'?'Signing in...':'Přihlašuji...'));
+
+  try{
+    const {data,error} = await db.auth.signInWithPassword({
+      email,
+      password
+    });
+
+    if(error) throw error;
+
+    await showSession(data.session);
+
+  }catch(error){
+    setStatus((lang.value==='en'?'Sign-in error: ':'Chyba přihlášení: ')+error.message);
+  }finally{
+    authBusy = false;
+    $('loginBtn').disabled = false;
+  }
+});
+
+// REGISTRACE
+
+$('registerBtn').addEventListener('click',async()=>{
+  if(authBusy) return;
+
+  const email = $('registerEmail').value.trim();
+  const password = $('registerPassword').value;
+  const confirmPassword = $('registerPasswordConfirm').value;
+
+  if(!email || !password || !confirmPassword){
+    setStatus((lang.value==='en'?'Complete all fields.':'Vyplň všechna pole.'));
+    return;
+  }
+
+  if(password.length < 6){
+    setStatus((lang.value==='en'?'Use at least 6 characters.':'Heslo musí mít alespoň 6 znaků.'));
+    return;
+  }
+
+  if(password !== confirmPassword){
+    setStatus((lang.value==='en'?'Passwords do not match.':'Hesla se neshodují.'));
+    return;
+  }
+
+  authBusy = true;
+  $('registerBtn').disabled = true;
+
+  setStatus((lang.value==='en'?'Creating account...':'Vytvářím účet...'));
+
+  try{
+    const {data,error} = await db.auth.signUp({
+      email,
+      password
+    });
+
+    if(error) throw error;
+
+    if(data.session){
+      await showSession(data.session);
+    }else{
+      setStatus(
+        (lang.value==='en'?'Confirm your email, then sign in.':'Registrace proběhla. Potvrď svůj e-mail a poté se přihlas.')
+      );
+
+      $('registerPassword').value = '';
+      $('registerPasswordConfirm').value = '';
+    }
+
+  }catch(error){
+    setStatus((lang.value==='en'?'Registration error: ':'Chyba registrace: ')+error.message);
+  }finally{
+    authBusy = false;
+    $('registerBtn').disabled = false;
+  }
+});
+
+// ODHLÁŠENÍ
+
+async function logout(){
+  if(isListening && recognition) recognition.stop();
+
+  const {error} = await db.auth.signOut();
+
+  if(error){
+    setStatus('Chyba odhlášení: '+error.message);
+    return;
+  }
+
+  showLoggedOut();
+}
+
+$('logoutBtn').addEventListener('click',logout);
+$('logout-settings').addEventListener('click',logout);
+
+// SLEDOVÁNÍ AUTH STAVU
+
+db.auth.onAuthStateChange((_event,session)=>{
+  setTimeout(()=>{
+    showSession(session);
+  },0);
+});
+
+// INICIALIZACE
+
+const {data,error} = await db.auth.getSession();
+
+if(error){
+  $('login').classList.remove('hidden');
+  setStatus('Chyba připojení: '+error.message);
+}else{
+  await showSession(data.session);
+}
+
+updateVoiceButtons();
+localizeApp();
+</script>
+
+ 
+  
+</body>
+</html>
