@@ -524,7 +524,7 @@ button:focus-visible{outline:2px solid #a8d8ff;outline-offset:3px}
  font:clamp(14px,2.1vh,21px) -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
  width:100%;margin:0;position:relative;min-height:100vh;
  padding:calc(40 * var(--unit)) 0 12px;color:#eefaff;
- background:#020917 url("../assets/elio-background.png") center top / max(100%,calc(177.7 * var(--unit))) calc(100 * var(--unit)) no-repeat;
+ background:#020917 url("https://tomii2005.github.io/Atlas-ia/assets/elio-background.png") center top / max(100%,calc(177.7 * var(--unit))) calc(100 * var(--unit)) no-repeat;
 }
 #login header,#login label,#login button,#login .entry,#login footer div,.motto,#login .or{display:flex;align-items:center;justify-content:center;gap:.6em}
 #login header{position:absolute;top:2.5vh;left:2.6%;right:2.6%;gap:1em}
