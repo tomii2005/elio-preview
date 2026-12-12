@@ -706,3 +706,30 @@ button:focus-visible{outline:2px solid #a8d8ff;outline-offset:3px}
 #app .quick-actions button{position:relative;overflow:hidden}
 #app .quick-actions button::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 50%,#49dfff0c);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.command-core::before,#app .view.active{animation:none}}
+
+
+/* V5 — ecosystem workspaces */
+.section-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:180px;padding:24px 30px;margin-bottom:20px;border:1px solid #347fa66b;border-radius:22px;background:radial-gradient(ellipse at 85% 50%,#075c8c44,transparent 58%),linear-gradient(130deg,#0b2238,#050d1c);box-shadow:0 12px 35px #0004}
+.section-kicker{font-size:10px;letter-spacing:3px;color:#75dfff;margin-bottom:12px}
+.section-hero h2{font-size:clamp(23px,3vw,34px);font-weight:500;margin:0 0 10px}
+.section-hero p{color:#a1b9cf;margin:0}
+.section-art{width:160px;flex:none;filter:drop-shadow(0 0 9px #00bfff88)}
+.section-art svg{display:block;width:100%;height:auto}
+.memory-categories{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+.memory-categories button{display:flex;align-items:center;gap:9px;padding:14px;color:#d9f4ff;background:#0b2136;border:1px solid #2b6687;border-radius:12px;text-align:left}
+.memory-categories button:hover,.memory-categories button.selected{border-color:#65eaff;background:#10446a}
+.memory-categories i{width:9px;height:9px;border-radius:50%;background:#52dfff;box-shadow:0 0 12px #00bfff}
+.memory-categories button:nth-child(2) i{background:#a18aff}.memory-categories button:nth-child(3) i{background:#73e8b3}.memory-categories button:nth-child(4) i{background:#ffd38b}
+.demo-item{padding:16px;margin:10px 0;border:1px solid #2b526f;border-radius:13px;background:#081b2c}
+.demo-item p{color:#b4cde1;overflow-wrap:anywhere;margin:8px 0 12px}
+.voice-wave{display:flex;justify-content:center;align-items:center;gap:4px;height:48px;margin:0 auto 12px}
+.voice-wave i{width:3px;height:var(--h);border-radius:5px;background:#39dfff;box-shadow:0 0 8px #00bfff;opacity:.35;transform:scaleY(.35)}
+.voice-orb.active~.voice-wave i{opacity:1;animation:wave-v5 .9s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-70ms)}
+@keyframes wave-v5{to{transform:scaleY(1)}}
+#app #view-notes,#app #view-memory{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+#app #view-notes.active,#app #view-memory.active{display:grid}
+#app #view-notes .section-hero,#app #view-memory .section-hero,#app .memory-categories{grid-column:1/-1;margin-bottom:0}
+#app #view-notes .panel,#app #view-memory .panel{margin:0;min-width:0}
+#app .settings-row strong{display:block;margin-bottom:5px}
+@media(max-width:760px){.section-hero{padding:18px;min-height:130px;gap:8px}.section-art{width:85px}.section-kicker{font-size:9px;letter-spacing:1.5px}.section-hero p{font-size:12px}.memory-categories{grid-template-columns:repeat(2,1fr)}#app #view-notes,#app #view-memory{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.voice-orb.active~.voice-wave i{animation:none;transform:none}}
