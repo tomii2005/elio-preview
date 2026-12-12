@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>E.L.IO. Preview</title><link rel="stylesheet" href="css/style.css?v=orbital-v2"></head><body><section id="app">
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>E.L.IO. Preview</title><link rel="stylesheet" href="css/style.css?v=command-v3"></head><body><section id="app">
 
   <aside class="sidebar">
 
@@ -6,32 +6,26 @@
 
     <div class="side-label">HLAVNÍ PROSTŘEDÍ</div>
 
-    <button class="nav-button active" data-view="chat">
-      ◈ &nbsp; Konverzace
+    <button class="nav-button active" data-view="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z"/></svg><span>Konverzace</span>
     </button>
 
-    <button class="nav-button" data-view="archive">
-      ▤ &nbsp; Archiv
+    <button class="nav-button" data-view="archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/></svg><span>Archiv</span>
     </button>
 
     <div class="side-label">OSOBNÍ PROSTOR</div>
 
-    <button class="nav-button" data-view="notes">
-      ▧ &nbsp; Poznámky
+    <button class="nav-button" data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg><span>Poznámky</span>
     </button>
 
-    <button class="nav-button" data-view="memory">
-      ◉ &nbsp; Dlouhodobá paměť
+    <button class="nav-button" data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg><span>Dlouhodobá paměť</span>
     </button>
 
     <div class="side-label">ROZHRANÍ</div>
 
-    <button class="nav-button" data-view="voice">
-      ◍ &nbsp; Hlasový režim
+    <button class="nav-button" data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg><span>Hlasový režim</span>
     </button>
 
-    <button class="nav-button" data-view="settings">
-      ⚙ &nbsp; Nastavení
+    <button class="nav-button" data-view="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m12 2 2 3 4-1 1 4 3 2-2 4 1 4-4 1-3 3-3-3-4 1-1-4-3-2 2-4-1-4 4-1z"/></svg><span>Nastavení</span>
     </button>
 
     <div class="sidebar-bottom">
@@ -58,7 +52,7 @@
 
     <section class="view active" id="view-chat">
 
-      <div class="panel chat-panel">
+      <div class="panel chat-panel command-home">
 
         <div class="chat-header">
           <div>
@@ -71,7 +65,7 @@
           </button>
         </div>
 
-        <div id="chat-messages">
+        <div class="command-welcome"><div class="core-stage"><div class="core-ring ring-a"></div><div class="core-ring ring-b"></div><div class="core-ring ring-c"></div><div class="command-core"><span>E.L.IO.</span></div></div><div class="core-caption">PERSONAL INTELLIGENCE ECOSYSTEM</div><h2>Jak ti dnes mohu pomoci?</h2><p>Tvůj prostor pro myšlenky, práci a objevování.</p><div class="quick-actions"><button data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg><strong>Hlasový režim</strong><small>Začni rozhovor</small></button><button data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg><strong>Moje paměť</strong><small>Osobní kontext</small></button><button data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Poznámky</strong><small>Zachyť myšlenku</small></button></div></div><div id="chat-messages">
           <p class="chat-message chat-assistant">
             Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?
           </p>
@@ -294,23 +288,17 @@
   <!-- MOBILNÍ NAVIGACE -->
 
   <nav id="mobile-nav">
-    <button class="active" data-view="chat">
-      <span>◈</span>Chat
+    <button class="active" data-view="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z"/></svg>Chat
     </button>
-    <button data-view="archive">
-      <span>▤</span>Archiv
+    <button data-view="archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/></svg>Archiv
     </button>
-    <button data-view="notes">
-      <span>▧</span>Poznámky
+    <button data-view="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>Poznámky
     </button>
-    <button data-view="memory">
-      <span>◉</span>Paměť
+    <button data-view="memory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m11-2-3 2M4 15l4-1m12 1-4-1"/></svg>Paměť
     </button>
-    <button data-view="voice">
-      <span>◍</span>Hlas
+    <button data-view="voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg>Hlas
     </button>
-    <button data-view="settings">
-      <span>⚙</span>Nastavení
+    <button data-view="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m12 2 2 3 4-1 1 4 3 2-2 4 1 4-4 1-3 3-3-3-4 1-1-4-3-2 2-4-1-4 4-1z"/></svg>Nastavení
     </button>
   </nav>
 
@@ -319,10 +307,10 @@
 <script>
 const $=id=>document.getElementById(id);
 const titles={chat:'Konverzace',archive:'Archiv',notes:'Poznámky',memory:'Dlouhodobá paměť',voice:'Hlasový režim',settings:'Nastavení'};
-document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{const v=b.dataset.view;document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));$('page-title').textContent=titles[v];});
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{const v=b.dataset.view;document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v && !e.closest('.quick-actions')));$('page-title').textContent=titles[v];});
 function msg(t,role){const p=document.createElement('div');p.className='chat-message chat-'+role;p.textContent=t;$('chat-messages').append(p);p.scrollIntoView({block:'nearest'});}
-$('chat-send').onclick=()=>{const t=$('chat-input').value.trim();if(!t)return;msg(t,'user');$('chat-input').value='';msg('Toto je ukázková odpověď. Náhled není připojen k AI ani databázi.','assistant');};
-$('new-chat').onclick=()=>{$('chat-messages').replaceChildren();msg('Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?','assistant');};
+$('chat-send').onclick=()=>{const t=$('chat-input').value.trim();if(!t)return;document.querySelector('.chat-panel').classList.remove('command-home');msg(t,'user');$('chat-input').value='';msg('Toto je ukázková odpověď. Náhled není připojen k AI ani databázi.','assistant');};
+$('new-chat').onclick=()=>{document.querySelector('.chat-panel').classList.add('command-home');$('chat-messages').replaceChildren();msg('Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?','assistant');};
 $('voice-start').onclick=()=>{$('voice-orb').classList.add('active');$('voice-status').textContent='Ukázka animace poslechu';};$('voice-stop').onclick=()=>{$('voice-orb').classList.remove('active');$('voice-status').textContent='Hlasový režim připraven.';};
 $('archive-list').textContent='Ukázkový rozhovor – návrh rozhraní';$('notes-list').textContent='Ukázková poznámka – nový nápad';$('memories').textContent='Ukázková vzpomínka – preference designu';
 for(const id of ['save-note','saveBtn','chat-mic','voice-send','logoutBtn','logout-settings']){if($(id))$(id).onclick=()=>alert('Pouze vizuální náhled – bez připojení k produkci.');}
