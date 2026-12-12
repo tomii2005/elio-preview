@@ -1,0 +1,330 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>E.L.IO. Preview</title><link rel="stylesheet" href="css/style.css"></head><body><section id="app">
+
+  <aside class="sidebar">
+
+    <div class="side-logo">E.L.IO.</div>
+
+    <div class="side-label">HLAVNÍ PROSTŘEDÍ</div>
+
+    <button class="nav-button active" data-view="chat">
+      ◈ &nbsp; Konverzace
+    </button>
+
+    <button class="nav-button" data-view="archive">
+      ▤ &nbsp; Archiv
+    </button>
+
+    <div class="side-label">OSOBNÍ PROSTOR</div>
+
+    <button class="nav-button" data-view="notes">
+      ▧ &nbsp; Poznámky
+    </button>
+
+    <button class="nav-button" data-view="memory">
+      ◉ &nbsp; Dlouhodobá paměť
+    </button>
+
+    <div class="side-label">ROZHRANÍ</div>
+
+    <button class="nav-button" data-view="voice">
+      ◍ &nbsp; Hlasový režim
+    </button>
+
+    <button class="nav-button" data-view="settings">
+      ⚙ &nbsp; Nastavení
+    </button>
+
+    <div class="sidebar-bottom">
+      <button class="nav-button" id="logoutBtn">
+        ↪ &nbsp; Odhlásit se
+      </button>
+    </div>
+
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <h1 id="page-title">Konverzace</h1>
+
+      <div class="topbar-right">
+        <span><span class="status-dot"></span>E.L.IO. · DEMO</span>
+      </div>
+    </header>
+
+    <div id="status"></div>
+
+    <!-- CHAT -->
+
+    <section class="view active" id="view-chat">
+
+      <div class="panel chat-panel">
+
+        <div class="chat-header">
+          <div>
+            <h2>Osobní inteligence</h2>
+            <div id="conversation-title">Ukázková konverzace</div>
+          </div>
+
+          <button class="secondary" id="new-chat">
+            ＋ Nový rozhovor
+          </button>
+        </div>
+
+        <div id="chat-messages">
+          <p class="chat-message chat-assistant">
+            Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?
+          </p>
+        </div>
+
+        <div class="chat-input-area">
+
+          <textarea id="chat-input"
+            placeholder="Napiš zprávu..."
+            maxlength="8000"></textarea>
+
+          <div class="controls">
+            <button class="primary" id="chat-send">
+              Odeslat
+            </button>
+
+            <button class="secondary" id="chat-mic">
+              🎙 Mikrofon
+            </button>
+
+            <button class="secondary" id="voice-toggle">
+              🔊 Hlas zapnutý
+            </button>
+          </div>
+
+          <div id="chat-status"></div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ARCHIV -->
+
+    <section class="view" id="view-archive">
+
+      <div class="panel">
+        <h2>Archiv konverzací</h2>
+        <p class="muted">
+          Tvoje předchozí rozhovory na jednom místě.
+        </p>
+
+        <input id="archive-search"
+          placeholder="Hledat v názvech rozhovorů...">
+
+        <div id="archive-list">Ukázkový archiv</div>
+      </div>
+
+    </section>
+
+    <!-- POZNÁMKY -->
+
+    <section class="view" id="view-notes">
+
+      <div class="panel">
+        <h2>Moje poznámky</h2>
+        <p class="muted">
+          Samostatný prostor pro nápady, úkoly a informace.
+          Poznámky nejsou totéž co dlouhodobá paměť.
+        </p>
+
+        <input id="note-title"
+          placeholder="Název poznámky">
+
+        <textarea id="note-content"
+          placeholder="Obsah poznámky..."></textarea>
+
+        <button class="primary" id="save-note">
+          Uložit poznámku
+        </button>
+
+        <button class="secondary hidden" id="cancel-note">
+          Zrušit úpravu
+        </button>
+
+      </div>
+
+      <div class="panel">
+        <h2>Uložené poznámky</h2>
+        <div id="notes-list">Načítám...</div>
+      </div>
+
+    </section>
+
+    <!-- PAMĚŤ -->
+
+    <section class="view" id="view-memory">
+
+      <div class="panel">
+        <h2>Dlouhodobá paměť</h2>
+
+        <p class="muted">
+          Informace, které má E.L.IO. používat
+          jako dlouhodobý osobní kontext.
+        </p>
+
+        <textarea id="memoryText"
+          placeholder="Co si mám zapamatovat?"></textarea>
+
+        <select id="category">
+          <option value="general">Obecné</option>
+          <option value="work">Práce</option>
+          <option value="personal">Osobní</option>
+          <option value="plans">Plány</option>
+        </select>
+
+        <button class="primary" id="saveBtn">
+          Uložit do paměti
+        </button>
+      </div>
+
+      <div class="panel">
+        <h2>Uložené vzpomínky</h2>
+        <div id="memories">Načítám...</div>
+      </div>
+
+    </section>
+
+    <!-- HLAS -->
+
+    <section class="view" id="view-voice">
+
+      <div class="panel voice-screen">
+
+        <h2>Hlasový režim</h2>
+
+        <p class="muted">
+          Komunikuj s E.L.IO. pomocí hlasu.
+        </p>
+
+        <div class="voice-orb" id="voice-orb">◈</div>
+
+        <p id="voice-status" class="muted">
+          Hlasový režim připraven.
+        </p>
+
+        <button class="primary" id="voice-start">
+          🎙 Začít mluvit
+        </button>
+
+        <button class="secondary" id="voice-stop">
+          Zastavit poslech
+        </button>
+
+        <div style="max-width:600px;margin:25px auto 0;text-align:left">
+          <textarea id="voice-input"
+            placeholder="Zde se zobrazí rozpoznaná řeč..."></textarea>
+
+          <button class="primary full" id="voice-send">
+            Odeslat zprávu
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NASTAVENÍ -->
+
+    <section class="view" id="view-settings">
+
+      <div class="panel">
+
+        <h2>Nastavení E.L.IO.</h2>
+
+        <div class="settings-row">
+          <div>
+            **Hlasový výstup**
+            <div class="muted">Čtení odpovědí nahlas</div>
+          </div>
+          <button class="secondary" id="settings-voice">
+            Zapnuto
+          </button>
+        </div>
+
+        <div class="settings-row">
+          <div>
+            **Rychlost hlasu**
+            <div class="muted">Tempo hlasového výstupu</div>
+          </div>
+          <select id="voice-rate" style="width:105px">
+            <option value="0.8">0.8×</option>
+            <option value="0.9">0.9×</option>
+            <option value="1" selected>1.0×</option>
+            <option value="1.1">1.1×</option>
+            <option value="1.2">1.2×</option>
+          </select>
+        </div>
+
+        <div class="settings-row">
+          <div>
+            **Účet**
+            <div class="muted">Odhlášení z aplikace</div>
+          </div>
+          <button class="secondary" id="logout-settings">
+            Odhlásit
+          </button>
+        </div>
+
+      </div>
+
+      <div class="panel">
+        <h2>O E.L.IO.</h2>
+        <div class="logo" style="font-size:27px">
+          E.L.IO.
+        </div>
+        <p class="muted">
+          Evolving – Learning – Intelligence – Organism
+        </p>
+        <p class="muted">
+          Personal Intelligence Ecosystem
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- MOBILNÍ NAVIGACE -->
+
+  <nav id="mobile-nav">
+    <button class="active" data-view="chat">
+      <span>◈</span>Chat
+    </button>
+    <button data-view="archive">
+      <span>▤</span>Archiv
+    </button>
+    <button data-view="notes">
+      <span>▧</span>Poznámky
+    </button>
+    <button data-view="memory">
+      <span>◉</span>Paměť
+    </button>
+    <button data-view="voice">
+      <span>◍</span>Hlas
+    </button>
+    <button data-view="settings">
+      <span>⚙</span>Nastavení
+    </button>
+  </nav>
+
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const titles={chat:'Konverzace',archive:'Archiv',notes:'Poznámky',memory:'Dlouhodobá paměť',voice:'Hlasový režim',settings:'Nastavení'};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{const v=b.dataset.view;document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));$('page-title').textContent=titles[v];});
+function msg(t,role){const p=document.createElement('div');p.className='chat-message chat-'+role;p.textContent=t;$('chat-messages').append(p);p.scrollIntoView({block:'nearest'});}
+$('chat-send').onclick=()=>{const t=$('chat-input').value.trim();if(!t)return;msg(t,'user');$('chat-input').value='';msg('Toto je ukázková odpověď. Náhled není připojen k AI ani databázi.','assistant');};
+$('new-chat').onclick=()=>{$('chat-messages').replaceChildren();msg('Ahoj. Jsem E.L.IO. Jak ti dnes mohu pomoci?','assistant');};
+$('voice-start').onclick=()=>{$('voice-orb').classList.add('active');$('voice-status').textContent='Ukázka animace poslechu';};$('voice-stop').onclick=()=>{$('voice-orb').classList.remove('active');$('voice-status').textContent='Hlasový režim připraven.';};
+$('archive-list').textContent='Ukázkový rozhovor – návrh rozhraní';$('notes-list').textContent='Ukázková poznámka – nový nápad';$('memories').textContent='Ukázková vzpomínka – preference designu';
+for(const id of ['save-note','saveBtn','chat-mic','voice-send','logoutBtn','logout-settings']){if($(id))$(id).onclick=()=>alert('Pouze vizuální náhled – bez připojení k produkci.');}
+for(const id of ['voice-toggle','settings-voice']){if($(id))$(id).onclick=()=>{$(id).textContent=$(id).textContent.includes('zapnut')||$(id).textContent==='Zapnuto'?'Vypnuto':'Zapnuto';};}
+</script></body></html>
