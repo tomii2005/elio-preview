@@ -686,3 +686,23 @@ button:focus-visible{outline:2px solid #a8d8ff;outline-offset:3px}
 #app #mobile-nav svg{display:block;margin:0 auto 4px}
 @media(max-width:760px){#app .command-home{min-height:70vh}.core-stage{width:175px;margin:6px auto 14px}.core-caption{font-size:8px;letter-spacing:1.6px}.quick-actions{gap:6px}.quick-actions button{padding:9px 7px;gap:4px}.quick-actions strong{font-size:11px}.quick-actions small{display:none}.quick-actions svg{width:19px;height:19px}.command-welcome p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.ring-c{animation:none}}
+
+
+/* V4 — deep space and energy field */
+#app .command-home{background:radial-gradient(ellipse at 50% 30%,#06467b55,transparent 48%),radial-gradient(ellipse at 80% 75%,#34175b33,transparent 50%),linear-gradient(150deg,#07172a88,#040a16bb)}
+.core-stage::before{content:"";position:absolute;inset:-20%;border-radius:50%;background:radial-gradient(circle,#008aff22,transparent 65%);pointer-events:none}
+.command-core{overflow:hidden;background:radial-gradient(ellipse at 30% 20%,#c9ffff 0%,#21dfff 5%,#006cde 18%,#08285a 42%,#02091c 76%);box-shadow:0 0 8px #d1ffff,0 0 30px #00bfffaa,0 0 90px #006bff88,inset 0 0 24px #48dfffaa,inset -18px -18px 35px #020617}
+.command-core::before{content:"";position:absolute;inset:-30%;background:repeating-radial-gradient(ellipse at 35% 35%,transparent 0 9px,#59dfff24 10px 11px,transparent 13px 22px);transform:rotate(-25deg);animation:energy-flow 16s linear infinite;pointer-events:none}
+.command-core::after{content:"";position:absolute;inset:5%;border-radius:50%;border:1px solid #6beaff55;box-shadow:inset 0 0 15px #00cfff55;pointer-events:none}
+.command-core span{position:relative;z-index:2;text-shadow:0 0 6px #fff,0 0 20px #00bfff}
+.ring-a{border-width:2px;box-shadow:0 0 12px #00cfff88}
+.ring-b{border-width:2px;box-shadow:0 0 12px #9666ff66}
+@keyframes energy-flow{to{transform:rotate(335deg)}}
+#app .view.active{animation:elio-enter .25s ease-out}
+@keyframes elio-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+#app .voice-screen{background:radial-gradient(ellipse at 50% 42%,#005db344,transparent 46%),radial-gradient(ellipse at 80% 80%,#53249b33,transparent 48%),#050d1c}
+#app .voice-orb{width:clamp(180px,30vw,320px);box-shadow:0 0 8px #d1ffff,0 0 40px #00bfff99,0 0 100px #006bff88,inset 0 0 28px #48dfff99,inset -20px -20px 45px #020617}
+#app .voice-screen h2{font-size:clamp(24px,3vw,34px);font-weight:500;letter-spacing:1px}
+#app .quick-actions button{position:relative;overflow:hidden}
+#app .quick-actions button::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 50%,#49dfff0c);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.command-core::before,#app .view.active{animation:none}}
