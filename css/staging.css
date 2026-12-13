@@ -736,3 +736,27 @@ button:focus-visible{outline:2px solid #a8d8ff;outline-offset:3px}
 
 .message-time{display:block;text-align:right;font-size:10px;opacity:.65;margin-top:8px}.time-gap{text-align:center;color:#8daec5;font-size:11px;margin:12px auto}
 #app .chat-panel.command-home .chat-header{display:flex;opacity:.8}
+
+/* Cosmic Glass — staging visual experiment */
+#app{--text:#f1f8ff;--muted:#b8cce1;--border:#79b9e65c;background:radial-gradient(ellipse at 12% 18%,#116bbd55,transparent 42%),radial-gradient(ellipse at 88% 32%,#7738a84a,transparent 42%),radial-gradient(ellipse at 45% 88%,#007fa444,transparent 48%),#030812}
+#app::before{opacity:.72;background-image:radial-gradient(circle,#d2f5ff99 .7px,transparent 1.3px),radial-gradient(circle,#a28cff88 .8px,transparent 1.5px);background-size:113px 127px,173px 191px}
+#app .sidebar,#app .panel,#app .section-hero,#app .topbar-right,#app #mobile-nav{background:linear-gradient(145deg,#8fcaff18,#10233b70 42%,#432b7050);border:1px solid transparent;background-clip:padding-box;box-shadow:0 12px 40px #0005,inset 0 1px 0 #e0f6ff44,inset 0 -1px 0 #b481ff33,0 0 0 1px #8ecaff50;-webkit-backdrop-filter:blur(20px) saturate(135%);backdrop-filter:blur(20px) saturate(135%)}
+#app .sidebar{border-radius:0 26px 26px 0}
+#app .panel{border-radius:26px}
+#app .panel::before{left:8%;width:84%;background:linear-gradient(90deg,transparent,#9cf5ff 22%,#b4baff 55%,#e0a1ff 82%,transparent);box-shadow:0 0 13px #67cfff88}
+#app .chat-panel{background:radial-gradient(ellipse at 25% 0%,#6acbff15,transparent 55%),linear-gradient(145deg,#294b714d,#08142585 65%,#4a286c40);box-shadow:0 0 0 1px #8edcff77,0 0 28px #00aaff22,18px 18px 55px #0006,inset 0 1px 0 #e4faff55}
+#app .chat-input-area,#app .item,#app .archive-item,#app .settings-row{background:linear-gradient(140deg,#9acfff13,#07122270);border-color:#87c8ef50;border-radius:18px;box-shadow:inset 0 1px 0 #c4eaff18}
+#app .chat-assistant{background:linear-gradient(135deg,#237fa74d,#142f5266);border:1px solid #78dfff80;box-shadow:inset 0 1px 0 #b6faff55,0 0 18px #00bfff16}
+#app .chat-user{background:linear-gradient(135deg,#567ba94d,#624b9860);border:1px solid #c0b5ff70;box-shadow:inset 0 1px 0 #f1e5ff44}
+#app input:not([type=checkbox]):not([type=range]),#app textarea,#app select{background:#07152680;border-color:#9bc8ee55;box-shadow:inset 0 2px 8px #0003;color:#f1f8ff}
+#app select option{background:#102039;color:#f1f8ff}
+#app .chat-input-area textarea{background:transparent;box-shadow:none}
+#app button.secondary,#app .quick-actions button,#app .memory-categories button{background:linear-gradient(145deg,#b2dfff22,#1a355a50);border:1px solid #a1cfff66;box-shadow:inset 0 1px 0 #e1f4ff44,0 3px 12px #0002;border-radius:15px}
+#app button.primary{background:linear-gradient(115deg,#138ed6bb,#5155d5bb 65%,#8547c6bb);border:1px solid #a6eaffaa;box-shadow:inset 0 1px 0 #e8faff88,0 0 18px #44bfff44;border-radius:15px}
+#app button:focus-visible,#app input:focus-visible,#app select:focus-visible,#app textarea:focus-visible{outline:2px solid #a5eaff;outline-offset:3px}
+#app button:not(:disabled):active{filter:brightness(1.2)}
+#app .nav-button.active,#app #mobile-nav button.active{background:linear-gradient(135deg,#8cecff30,#9e75ff30);box-shadow:inset 0 1px 0 #d9faff55,0 0 14px #4ccaff25}
+#app .voice-screen{background:radial-gradient(ellipse at 50% 40%,#126db64d,transparent 52%),linear-gradient(145deg,#a4d5ff18,#10213b66,#58377744)}
+#app .command-core,#app .voice-orb{border-color:#d0f7ff;box-shadow:0 0 12px #b5faff,0 0 38px #00bfff88,18px 5px 70px #a24cff66,inset 0 0 28px #7ceaff88,inset -20px -20px 45px #020617}
+@media(max-width:760px){#app .main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}#app #mobile-nav{left:9px;right:9px;bottom:calc(9px + env(safe-area-inset-bottom));padding:6px 3px;border-radius:23px;background:linear-gradient(135deg,#294e75c9,#0b172bdf 55%,#42305bc9);box-shadow:0 0 0 1px #a0dfff77,0 8px 30px #0008,inset 0 1px 0 #d4f4ff66}#app .panel{border-radius:21px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}#app .chat-input-area{padding:10px}#app .section-hero{border-radius:20px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#app .panel,#app .sidebar,#app .section-hero,#app #mobile-nav{background:#102139ed}}
