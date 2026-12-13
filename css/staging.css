@@ -760,3 +760,17 @@ button:focus-visible{outline:2px solid #a8d8ff;outline-offset:3px}
 #app .command-core,#app .voice-orb{border-color:#d0f7ff;box-shadow:0 0 12px #b5faff,0 0 38px #00bfff88,18px 5px 70px #a24cff66,inset 0 0 28px #7ceaff88,inset -20px -20px 45px #020617}
 @media(max-width:760px){#app .main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}#app #mobile-nav{left:9px;right:9px;bottom:calc(9px + env(safe-area-inset-bottom));padding:6px 3px;border-radius:23px;background:linear-gradient(135deg,#294e75c9,#0b172bdf 55%,#42305bc9);box-shadow:0 0 0 1px #a0dfff77,0 8px 30px #0008,inset 0 1px 0 #d4f4ff66}#app .panel{border-radius:21px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}#app .chat-input-area{padding:10px}#app .section-hero{border-radius:20px}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#app .panel,#app .sidebar,#app .section-hero,#app #mobile-nav{background:#102139ed}}
+
+/* Cosmic Glass V2 — optical highlights and clearer glass */
+#app{background:radial-gradient(ellipse at 15% 15%,#168bc477,transparent 42%),radial-gradient(ellipse at 90% 35%,#8539c477,transparent 43%),radial-gradient(ellipse at 35% 85%,#008fb455,transparent 50%),#030812}
+#app .panel,#app .section-hero,#app .sidebar{background:linear-gradient(125deg,#d6f5ff24 0%,#8bcaff0c 24%,#07142638 52%,#a68cff19 100%);border:1px solid #c2e9ff70;box-shadow:inset 0 2px 1px #effaff55,inset 2px 0 2px #8eeaff33,inset -2px -2px 2px #c28bff44,0 12px 36px #0005,0 0 16px #59baff22;-webkit-backdrop-filter:blur(9px) saturate(155%);backdrop-filter:blur(9px) saturate(155%)}
+#app .chat-panel{background:linear-gradient(125deg,#d6f5ff20,#10263b26 42%,#07142644 65%,#a68cff19);border:1px solid #b8eaff99;box-shadow:inset 0 2px 2px #f1fbff66,inset -2px -2px 2px #c28bff55,-4px 0 22px #00d9ff30,4px 0 22px #b35aff30,0 20px 50px #0005}
+#app .panel::before{left:4%;width:92%;height:2px;background:linear-gradient(90deg,transparent,#d9ffff 15%,#86dfff 40%,#c9a0ff 80%,transparent);box-shadow:0 0 10px #8bdfff88}
+#app .chat-input-area,#app .item,#app .archive-item,#app .settings-row{background:linear-gradient(145deg,#d5efff1c,#09172a35);border-color:#b9e6ff66;box-shadow:inset 0 1px 1px #e6faff55,inset 0 -1px 1px #ac94ff33}
+#app button.secondary,#app .quick-actions button,#app .memory-categories button{background:linear-gradient(165deg,#e1f5ff38,#8ab9ed12 48%,#142b4533 52%,#b5a0ff24);border-color:#c3eaff88;box-shadow:inset 0 1px 1px #fff8,inset 0 -1px 1px #a8bfff44,0 4px 12px #0003}
+#app .chat-assistant,#app .chat-user{background:linear-gradient(145deg,#bcecff28,#10304b40);border-color:#a6eaffaa;box-shadow:inset 0 1px 1px #e5ffff66,0 0 15px #00cfff22}
+#app .chat-user{background:linear-gradient(145deg,#c7b9ff30,#37275d44);border-color:#d6baff99}
+#app input:not([type=checkbox]):not([type=range]),#app textarea,#app select{background:#07152655;border-color:#c1eaff77}
+#app .chat-input-area textarea{background:transparent}
+@media(max-width:760px){#app #mobile-nav{background:linear-gradient(145deg,#b9eaff36,#11243b9c 50%,#a18bff36);border:1px solid #c4eaff99;box-shadow:inset 0 2px 1px #fff7,inset 0 -1px 2px #bba0ff77,0 8px 30px #0007;-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#app .panel,#app .sidebar,#app .section-hero,#app #mobile-nav{background:#102139ed}}
